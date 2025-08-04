@@ -1,2 +1,4 @@
 v*/
-infra.json
+node_modules/
+db.json
+.env

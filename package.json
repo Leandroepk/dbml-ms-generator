@@ -8,7 +8,7 @@
     "lib": "lib"
   },
   "scripts": {
-    "start": "node index.js"
+    "start": "node src/index.js"
   },
   "repository": {
     "type": "git",
@@ -19,5 +19,9 @@
   "bugs": {
     "url": "https://github.com/Leandroepk/dbml-ms-generator/issues"
   },
-  "homepage": "https://github.com/Leandroepk/dbml-ms-generator#readme"
+  "homepage": "https://github.com/Leandroepk/dbml-ms-generator#readme",
+  "dependencies": {
+    "dotenv": "^17.2.1",
+    "openai": "^5.11.0"
+  }
 }

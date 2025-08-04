@@ -10,14 +10,24 @@ Enumerar y generar DBML de todos los microservicios de la aplicación.
 git clone https://github.com/leandroeisi/dbml.git
 ```
 
-2. Replicar infra.example.json en infra.json
+2. Replicar db.example.json en db.json
 ```bash
-cp infra.example.json infra.json
+cp db.example.json db.json
 ```
 
-3. Ejecutar el script de generación
+3. Instalar dependencias
+```bash
+npm install
+```
+
+4. Replicar .env.example en .env
+```bash
+cp .env.example .env
+```
+
+5. Ejecutar el script de generación
 ```bash
 node gen.js
 ```
 
-4. Happy coding!
+6. Happy coding!
