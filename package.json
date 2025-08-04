@@ -1,0 +1,23 @@
+{
+  "name": "dbml-ms-generator",
+  "version": "1.0.0",
+  "description": "Enumerar y generar DBML de todos los microservicios de la aplicación.",
+  "type": "module",
+  "main": "index.js",
+  "directories": {
+    "lib": "lib"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Leandroepk/dbml-ms-generator.git"
+  },
+  "author": "Leandroepk",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Leandroepk/dbml-ms-generator/issues"
+  },
+  "homepage": "https://github.com/Leandroepk/dbml-ms-generator#readme"
+}
